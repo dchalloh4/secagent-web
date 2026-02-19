@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Global styling tuned for Tailwind + Nuxt UI. */
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html,
+body,
+#__nuxt {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+.bg-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.22) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+html.dark .bg-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(148, 163, 184, 0.16) 1px, transparent 0);
+}
+
+.hero-glow {
+  background:
+    radial-gradient(900px 500px at 20% 10%, rgba(16, 185, 129, 0.20) 0%, transparent 60%),
+    radial-gradient(800px 450px at 80% 20%, rgba(139, 92, 246, 0.18) 0%, transparent 65%),
+    linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(139, 92, 246, 0.12));
+}
+
+.surface {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+html.dark .surface {
+  background: rgba(2, 6, 23, 0.60);
+  border-color: rgba(51, 65, 85, 0.55);
+}
+
